@@ -25,6 +25,19 @@ a {
 	background-color: #fff;
 }
 
+.page-header {
+	padding: 1rem 4%;
+	color: #233b49;
+}
+
+.page-header h1 {
+	margin-bottom: 0.25rem;
+}
+
+.page-header p {
+	margin-top: 0;
+}
+
 div img {
 	width: 100%;
 	max-width: 225px; 
@@ -55,6 +68,28 @@ div img {
 	background-color: #FFFCE6;
 }
 
+.col-3 {
+	background-color: #F4D239;
+}
+
+.col-4 {
+	background-color: #C4B9AD;
+}
+
+.col-6 {
+	background-color: #D8C8E8;
+}
+
+.row-3 > [class*="col-"] {
+	flex: 0 0 100%;
+	margin-left: 0;
+}
+
+.row-4 > .col-4 {
+	flex: 0 0 100%;
+	margin-left: 0;
+}
+
 /* Tablet Landscape Screen Sizes */
 @media only screen and (min-width: 480px)  {
 	
@@ -62,24 +97,64 @@ div img {
   .col-2 {
 		flex: 0 0 44%;
 	}
-  
-  
 
+  .col-3 {
+		flex: 0 0 92%;
+	}
 
+  .row-5 .col-2 {
+		flex: 0 0 92%;
+		order: -1;
+	}
+
+  .col-6 {
+		flex: 0 0 44%;
+	}
 
 }
 /* Desktop screen Sizes */
 @media only screen and (min-width: 768px) {
   
-  
  	.col-1 {
 		flex: 0 0 20%;
 	}
   
-  
-  
 	.col-2 {
 		flex: 0 0 44%;
+	}
+
+	.col-3 {
+		flex: 0 0 68%;
+	}
+
+	.col-4 {
+		flex: 0 0 100%;
+		margin-left: 0;
+	}
+
+	.row-3 > [class*="col-"] {
+		margin-left: 4%;
+	}
+
+	.row-3 > .col-1 {
+		flex: 0 0 20%;
+	}
+
+	.row-3 > .col-3 {
+		flex: 0 0 68%;
+	}
+
+	.row-4 > .col-4 {
+		flex: 0 0 100%;
+	}
+
+	.row-5 .col-2 {
+		flex: 0 0 44%;
+		order: initial;
+	}
+
+	.col-6 {
+		flex: 0 0 15.2%;
 	}
 
 }

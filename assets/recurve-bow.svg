@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" role="img" aria-labelledby="title description">
+  <title id="title">Recurve bow illustration</title>
+  <desc id="description">A stylized recurve bow with curved limbs, string, riser, and arrow.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f1e7"/>
+      <stop offset="1" stop-color="#dbe8e9"/>
+    </linearGradient>
+    <linearGradient id="limb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#334d5c"/>
+      <stop offset="1" stop-color="#718c93"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="330" rx="18" fill="url(#background)"/>
+  <circle cx="250" cy="165" r="118" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/>
+  <path d="M253 157C307 125 349 78 353 39C356 16 337 13 329 34C315 72 287 111 250 137"
+        fill="none" stroke="url(#limb)" stroke-width="13" stroke-linecap="round"/>
+  <path d="M253 173C307 205 349 252 353 291C356 314 337 317 329 296C315 258 287 219 250 193"
+        fill="none" stroke="url(#limb)" stroke-width="13" stroke-linecap="round"/>
+  <path d="M353 39C363 105 363 225 353 291" fill="none" stroke="#52636a" stroke-width="2.5"/>
+  <path d="M245 129L253 129L269 158L265 169L270 183L255 201L247 201L237 183L241 169L237 158Z"
+        fill="#c47b3d" stroke="#70482d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M247 151L260 151L263 176L248 176Z" fill="#6b4936"/>
+  <path d="M90 164H328" fill="none" stroke="#344653" stroke-width="3"/>
+  <path d="M90 164L108 155V173Z" fill="#c47b3d"/>
+  <path d="M328 164L316 158V170Z" fill="#344653"/>
+  <path d="M212 140H220M212 190H220M281 146H291M281 184H291" stroke="#f6f1e7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="250" cy="165" r="5" fill="#f6f1e7"/>
+</svg>
