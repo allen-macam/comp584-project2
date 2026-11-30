@@ -104,6 +104,7 @@ div img {
 
   .row-5 .col-2 {
 		flex: 0 0 92%;
+		/* Put the wide card first on tablet; mobile and desktop retain source order. */
 		order: -1;
 	}
 
